@@ -1,0 +1,5 @@
+{
+  "name": "CMI Extractor for RASMAL GROUP By maissine mohammed",
+  "description": "An application to upload, extract, and analyze financial data from CMI (Centre Monétique Interbancaire) PDF statements using AI. Visualize key metrics on a dashboard, manage transactions, and export reports.",
+  "requestFramePermissions": []
+}
